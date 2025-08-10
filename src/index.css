@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Gidole&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Give+You+Glory&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+SC:ital,wght@0,100..900;1,100..900&family=Darker+Grotesque:wght@300..900&display=swap');
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+  /* font-size: large; */
+}
+
+/* Base: Universal font for all devices */
+* {
+   font-family: "Share Tech", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+
+/* Logo styles - Default (mobile/tablet): Poiret One */
+#logo,
+.logo {
+  font-family: "Share Tech", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Override for desktop */
+@media (min-width: 1024px) {
+  #logo,
+  .logo {
+    font-family: "Give You Glory", cursive;
+    font-weight: 400;
+    font-style: normal;
+  }
+  * {
+ font-family: "Give You Glory", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+}
